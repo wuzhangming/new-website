@@ -9,7 +9,7 @@
 
     <!-- 第一个 -->
     <VideoText
-    src="public/video/网站5.mp4"
+    src="/video/网站5.mp4"
     :font-size="18"
     class="title-main">
       my world
@@ -17,7 +17,7 @@
 
     <!--第二个 -->
     <VideoText
-      src="public/video/网站7.mp4"
+      src="/video/网站7.mp4"
       :font-size="19"
       class="title-passion">
       my passion
